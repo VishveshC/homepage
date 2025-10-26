@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+/* Global variables */
+:root {
+    --dark-bg: #1a1a1a;
+    --primary-text: #e0e0e0;
+    --secondary-text: #a0a0a0;
+    --card-bg: #2c2c2c;
+    --accent-color: #00bcd4;
+    --accent-hover: #00e5ff;
+    --border-color: #444;
+}
+
+/* Body Styling */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--dark-bg);
+    color: var(--primary-text);
+    line-height: 1.6;
+}
+
+.foot {
+    position: bottom;
+}
+/* Header and Navigation */
+.navbar.bg-dark {
+    background-color: var(--card-bg) !important;
+    border-bottom: 1px solid var(--border-color);
+    padding: 15px;
+    padding-bottom: 5px !important;
+    text-align: middle;
+}
+
+.nav-link {
+    transition: color 0.3s ease;
+    margin-left: -5px;
+}
+
+.nav-link:hover, .navbar-brand:hover {
+    color: var(--accent-hover) !important;
+}
+
+.navbar-brand {
+    padding-top: 0px !important;
+}
+/* Main Content Styling */
+main.container {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.jumbotron-custom {
+    padding: 4rem 2rem;
+    margin-top: 2rem;
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.jumbotron-custom h1 {
+    color: #ffffff;
+}
+
+/* Generic page titles */
+.page-title {
+    margin-bottom: 30px;
+    color: var(--accent-color);
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 10px;
+    font-weight: 700;
+}
+
+/* Interactive elements */
+.btn-primary {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-hover);
+    border-color: var(--accent-hover);
+    transform: translateY(-2px); /* Subtle lift effect */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+    transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+
+/* Form Styling */
+.form-control {
+    background-color: #333;
+    color: var(--primary-text);
+    border: 1px solid var(--border-color);
+}
+
+.form-control:focus {
+    background-color: #333;
+    color: var(--primary-text);
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 0.2rem rgba(0, 188, 212, 0.25);
+}
+
+/* Other Elements */
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul li {
+    background-color: var(--card-bg);
+    padding: 5px;
+    padding-right: 10px !important;
+    margin-bottom: 10px;
+    border-left: 4px solid var(--accent-color);
+    border-radius: 4px;
+}
+
+/* Footer */
+footer {
+    padding: 20px;
+    margin-top: 40px;
+    color: var(--secondary-text);
+    font-size: 0.9em;
+}

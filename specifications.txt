@@ -1,0 +1,30 @@
+## Specifications:
+
+### HTML tags used
+1. <nav>: For the main navigation bar section.
+2. <a>: For hyperlinks to navigate between pages.
+3. <div>: For generic containers.
+4. <ul>: For the unordered list of hobbies.
+5. <li>: For each item in the hobbies list.
+6. <main>: Default main.
+7. <header>: To contain the navigation bar at the top of each page.
+8. <p>: For paragraphs of text.
+9. <button>: For button elements on the home and contact pages.
+10. <form>: To create the contact form for user input.
+11. <script>: For the JS logic
+12. <meta>: The metadata (responsive page for mobile) for the webpage
+13. <link>: To link the CSS file
+
+### CSS properties used
+1. background-color: To set the background color of the body and other elements.
+2. font-family: To define the font for the site.
+3. color: To set the text color.
+4. margin-top: Margin.
+5. padding: Padding inside div.
+6. Used global variables throughout style.css
+
+### Bootstrap Usage
+I used Bootstrap for a responsive navigation bar that collapses on mobile screens, pre-styled components like buttons and form controls for a simple implementation of styles across all devices.
+
+### JavaScript Usage
+I used JavaScript to add interactivity in two ways: to create a welcome alert when a user clicks the "Greeting" button on the homepage, and to perform form sanitization on the contact form to ensure all fields are filled out before submission.
